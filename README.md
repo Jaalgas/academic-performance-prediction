@@ -1,8 +1,44 @@
 # Machine Learning for Academic Performance Prediction
 
-An academic machine learning case study comparing how academic, socioeconomic, behavioral, and contextual features predict student exam scores. Linear models, random forests, and multilayer perceptrons (MLPs) are evaluated on regression, four-class classification, and binary classification tasks.
+An academic machine learning project examining how student characteristics contribute to exam-score prediction. Linear models, random forests, and multilayer perceptrons (MLPs) are compared across three feature groups and three prediction tasks.
 
-The contribution is a structured comparison of three manually selected feature sets. In the saved notebook outputs, the full-feature MLP achieves **R² = 0.7230**, **four-class accuracy = 0.8669**, and **binary accuracy = 0.9425**. These are results on one dataset and one held-out split; the project has not been validated for university admissions decisions.
+**Focus:** feature-set comparisons, preprocessing pipelines, model selection, and evaluation.
+
+**Stack:** Python · pandas · scikit-learn · Matplotlib · seaborn
+
+## Results
+
+The full-feature MLP achieves the strongest saved results among the compared models:
+
+| Task | Held-out result |
+| --- | ---: |
+| Exam-score regression | R² = **0.7230** |
+| Four-class classification | Accuracy = **0.8669** |
+| Binary classification | Accuracy = **0.9425** |
+
+Academic-performance-related features predict more effectively than the indirect/contextual group alone; combining all 19 predictors improves results. These are saved notebook outputs from one dataset and split, not external validation or causal findings.
+
+![Project results summary](https://github.com/user-attachments/assets/d113b37d-ef9b-4d4c-91af-539218efbfa1)
+
+*Original project summary; the notebook contains the precise metrics above.*
+
+## Explore the project
+
+- [Notebook](<Final_ML_project%20(1).ipynb>) — experiments and saved outputs.
+- [Report](REPORT.pdf) — methodology and discussion.
+- [Dataset](StudentPerformanceFactors.csv) — 6,607 rows, 19 predictors, and exam scores.
+
+## Run locally
+
+```sh
+python -m pip install jupyterlab pandas numpy scikit-learn matplotlib seaborn imbalanced-learn
+jupyter lab
+```
+
+Open the notebook and apply the data-path and missing-import corrections in the details below. Dependencies are unpinned. The models have not been validated for admissions or student assessment.
+
+<details>
+<summary><strong>Feature sets, methodology, complete results, setup corrections, and references</strong></summary>
 
 ## Research objectives
 
@@ -136,3 +172,5 @@ References retained from the report:
 - *Student Performance Factors*, Kaggle (2024), [dataset source](https://www.kaggle.com/datasets/lainguyn123/student-performance-factors).
 
 No repository license file is present. Public access alone does not establish reuse or redistribution permission; verify applicable code and dataset terms before reuse.
+
+</details>
